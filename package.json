@@ -19,17 +19,17 @@
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.3",
+		"@biomejs/biome": "^2.6.11",
 		"@shadcn-registry-docs-template/config": "workspace:*",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.0",
-		"turbo": "^2.11.10",
-		"typescript": "^7.0.2"
+		"lint-staged": "^17.7.1",
+		"turbo": "^2.11.17",
+		"typescript": "^7.1.2"
 	},
 	"lint-staged": {
 		"*.{js,ts,cjs,mjs,d.cts,d.mts,jsx,tsx,json,jsonc}": [
 			"biome check --write ."
 		]
 	},
-	"packageManager": "bun@1.4.4"
+	"packageManager": "bun@1.5.0"
 }
